@@ -1,12 +1,12 @@
 # Project
 
-Name: cs162
+Name:
 
-Type: learning
+Type:
 
-MPS: learning/berkeley/cs162
+MPS:
 
-Created: 2026-06-07
+Created:
 
 Status: Active
 
